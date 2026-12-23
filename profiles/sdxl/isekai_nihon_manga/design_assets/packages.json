@@ -1,0 +1,31 @@
+{
+    "packages": [
+        {
+            "download_url": "https://github.com/popchami/comfyui-mobile-system/releases/download/isekai-nihon-design-assets-v1/isekai_nihon_design_assets_v1.zip",
+            "filename": "isekai_nihon_design_assets_v1.zip",
+            "images": [
+                {
+                    "description": "\u500b\u4eba\u901a\u4fe1\u677f\u306e\u6b63\u672c\u30c7\u30b6\u30a4\u30f3\u753b\uff08\u6b63\u9762\u30fb\u5074\u9762\u30fb\u88cf\u9762\uff09",
+                    "file": "personal_communication_slate_design_v1.png",
+                    "height": 1088,
+                    "sha256": "c74de336ee2ec0d99143671242e0d069462ce4e7afc6cb2bf59ed623826bd220",
+                    "size_bytes": 1798290,
+                    "width": 2320
+                },
+                {
+                    "description": "\u7570\u4e16\u754c\u30cb\u30db\u30f3\u901a\u4fe1\u30ed\u30b4",
+                    "file": "isekai_nihon_tsushin_logo_v1.png",
+                    "height": 512,
+                    "sha256": "ed14244675b14a5bfff1f099e0ed4eaa0460827df6c2d9c93484743e74402fe0",
+                    "size_bytes": 565765,
+                    "width": 1536
+                }
+            ],
+            "package_id": "isekai-nihon-design-assets-v1",
+            "release_tag": "isekai-nihon-design-assets-v1",
+            "sha256": "4ef01a50dd96e4ec5d5f57626793238cdf2982da0b11468124c2184843ef8b0c",
+            "size_bytes": 2365692,
+            "zip_internal_root": "isekai_nihon_design_assets_v1"
+        }
+    ]
+}

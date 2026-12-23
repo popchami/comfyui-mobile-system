@@ -44,3 +44,10 @@
 ## ロゴ
 - 「異世界ニホン通信」ロゴは通信板（正本デザイン）と羽根ペン、新聞題字風
 - 表紙に毎回同じロゴを合成して統一感を出す
+
+## デザイン資産の保管場所
+- 個人通信板の正本デザイン画と「異世界ニホン通信」ロゴは、GitHub Release
+  `isekai-nihon-design-assets-v1` の
+  `isekai_nihon_design_assets_v1.zip` に保管する
+- 取得元・容量・SHA-256は `design_assets/README.md` と
+  `design_assets/packages.json` を参照する
